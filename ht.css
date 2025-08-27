@@ -1,0 +1,19 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* .image{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
+} */
+ .image1{
+    animation-name: haadi;
+    animation-duration: 5s;
+ }
+ @keyframes haadi{
+    0%{transform: scale(2);}
+    100%{transform: scale(1.5);}
+    25%{transform: scale(1.7) ; background-color: blue;}
+    
+ }
